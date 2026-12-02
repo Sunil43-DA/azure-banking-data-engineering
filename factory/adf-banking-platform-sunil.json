@@ -1,0 +1,16 @@
+{
+	"name": "adf-banking-platform-sunil",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "uksouth",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "35722e54-4339-4875-86ae-9f79a6e085de",
+		"tenantId": "839c4653-5145-4477-a432-bbe72d342645"
+	}
+}

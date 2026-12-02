@@ -1,0 +1,11 @@
+{
+	"name": "LS_ADLS_Banking",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://stretaildata21112643.dfs.core.windows.net/"
+		}
+	}
+}
